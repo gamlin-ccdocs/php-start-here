@@ -1,0 +1,30 @@
+{
+    "name": "vicistack/start-here",
+    "description": "Start Here: Your Guide to ViciStack (Based on What You Actually Need)",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "start",
+        "here"
+    ],
+    "homepage": "https://vicistack.com/blog/start-here/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\StartHere\\": "src/"
+        }
+    }
+}
